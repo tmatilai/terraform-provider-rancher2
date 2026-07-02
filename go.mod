@@ -105,7 +105,7 @@ require (
 	github.com/rancher/lasso v0.0.0-20220627205005-00d9c8e9dda6 // indirect
 	github.com/rancher/rke v1.3.13-rc5 // indirect
 	github.com/rancher/wrangler v1.0.1-0.20220520195731-8eeded9bae2a // indirect
-	github.com/sirupsen/logrus v1.8.1 // indirect
+	github.com/sirupsen/logrus v1.8.3 // indirect
 	github.com/spf13/afero v1.6.0 // indirect
 	github.com/spf13/pflag v1.0.5 // indirect
 	github.com/ulikunitz/xz v0.5.5 // indirect
